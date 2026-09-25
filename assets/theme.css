@@ -92,12 +92,12 @@
   --rank-3-rule: #b7794a;
 
   /* Track badges */
-  --track-stft-bg: #dde6ea;
-  --track-stft-text: #1f4a5c;
-  --track-wav-bg: #ece2cf;
-  --track-wav-text: #6a4a12;
-  --track-other-bg: #e4dee9;
-  --track-other-text: #4e3a63;
+  --track-stft-bg: #d9eefa;
+  --track-stft-text: #17587a;
+  --track-wav-bg: #fdebc8;
+  --track-wav-text: #7a4a00;
+  --track-other-bg: #eee4fc;
+  --track-other-text: #5a3b8c;
 
   /* --- Elevation: hairlines do most of the work here --- */
   --shadow-md: 0 4px 14px rgba(20, 26, 36, 0.07);
@@ -158,12 +158,12 @@
   --rank-3-text: #e8c1a1;
   --rank-3-rule: #9c6a41;
 
-  --track-stft-bg: #1f3138;
-  --track-stft-text: #a5c8d6;
-  --track-wav-bg: #37301f;
-  --track-wav-text: #dcc38b;
-  --track-other-bg: #302939;
-  --track-other-text: #c3b0d8;
+  --track-stft-bg: #1c3a4b;
+  --track-stft-text: #a3d8f2;
+  --track-wav-bg: #45381a;
+  --track-wav-text: #f3d282;
+  --track-other-bg: #4a3b66;
+  --track-other-text: #e6dafb;
 
   --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.34);
 }
