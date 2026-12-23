@@ -3,11 +3,11 @@
     "models/barista.json",
     "models/cnn.json",
     "models/diver.json",
+    "models/diver1_01s.json",
     "models/htnet.json",
     "models/logistic.json",
     "models/mlp.json",
     "models/popt.json"
   ],
-  "schema_version": 1,
-  "unpublished_models": []
+  "schema_version": 1
 }
