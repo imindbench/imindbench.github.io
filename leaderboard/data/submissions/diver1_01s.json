@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "model_id": "diver1_01s",
+  "display_name": "DIVER-1-0.1s",
+  "pretrained": true,
+  "pretrained_on": "Private data + AJILE12",
+  "description": "DIVER-1-0.1s (12 layers, width 256, 0.1 s patches), released iEEG weights, frozen encoder. All patch tokens of layer 11 of 12 (after the final norm) are read out with scikit-learn logistic regression (L2, C=1) on standardized features, fitted on the train split only; the last layer gives 64.82 on Main. Same filtering, re-referencing and resampling chain as the DIVER row. Coordinates given to the model: MNI152 for BYD (channels without coordinates dropped), Brain Treebank X/Y/Z as distributed for Neuroprobe v2, none for Pippi. Only test ROC-AUC is reported.",
+  "coverage_note": null
+}
